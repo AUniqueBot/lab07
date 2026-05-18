@@ -1,0 +1,379 @@
+{
+  "meta": {
+    "resume_path": "inputs/weak_resume.pdf",
+    "job_path": "inputs/job_unrelated.txt",
+    "degree": "RTIS",
+    "model": "ollama/llama3.2:3b",
+    "generated_at": "2026-05-11T16:07:39"
+  },
+  "resume_profile": {
+    "name": "JAMIE LEE",
+    "contact": {
+      "email": "jamie@gmail.com",
+      "phone": "",
+      "linkedin": "",
+      "github": "",
+      "portfolio": ""
+    },
+    "summary": "",
+    "education": [
+      {
+        "school": "DigiPen Institute of Technology Singapore",
+        "degree": "Bachelor of Science in Real-Time Interactive Simulation (RTIS)",
+        "graduation_date": "May 2026",
+        "courses": []
+      }
+    ],
+    "projects": [
+      {
+        "title": "3D Game",
+        "date": "2025",
+        "bullets": [
+          "Made a game with a game loop and sprite rendering.",
+          "Built a level editor.",
+          "Added mob spawner and enemy AI.",
+          "Implemented HP bar and HUD using C++."
+        ]
+      },
+      {
+        "title": "Game Jam Project",
+        "date": "2024",
+        "bullets": [
+          "Shipped a game in 48 hours.",
+          "Did collision detection.",
+          "Made asset pipeline."
+        ]
+      },
+      {
+        "title": "Multiplayer Game",
+        "date": "2023",
+        "bullets": [
+          "Worked on multiplayer netcode.",
+          "Built game loop and tiled map loading."
+        ]
+      }
+    ],
+    "experience": [
+      {
+        "title": "",
+        "company": "",
+        "date": "",
+        "bullets": []
+      }
+    ],
+    "skills": {
+      "languages": [
+        "C++"
+      ],
+      "frameworks": [
+        "Unity",
+        "Unreal"
+      ],
+      "tools": [
+        "ImGUI"
+      ],
+      "concepts": [
+        "RTIS"
+      ],
+      "platforms": [
+        ""
+      ]
+    }
+  },
+  "jd_profile": {
+    "required_skills": [
+      "Google Ads",
+      "Meta Ads Manager",
+      "copywriting skills in English",
+      "email marketing platforms",
+      "analytical mindset"
+    ],
+    "preferred_skills": [
+      "A/B testing and conversion rate optimisation",
+      "SEO fundamentals",
+      "customer segmentation and lifecycle marketing",
+      "graphic design skills (Canva, Figma, or Adobe suite)"
+    ]
+  },
+  "keyword_match": {
+    "present": [
+      {
+        "keyword": "C++",
+        "category": "tool",
+        "found_in": "skills",
+        "exact_match": true
+      },
+      {
+        "keyword": "Unity",
+        "category": "framework",
+        "found_in": "skills",
+        "exact_match": true
+      }
+    ],
+    "missing": [
+      {
+        "keyword": "Google Ads",
+        "category": "tool",
+        "importance": "required",
+        "suggested_section": "projects",
+        "why_it_matters": "The JD states that Google Ads is a required skill, but it does not appear in the r\u00e9sum\u00e9's projects section."
+      },
+      {
+        "keyword": "Meta Ads Manager",
+        "category": "tool",
+        "importance": "required",
+        "suggested_section": "projects",
+        "why_it_matters": "The JD states that Meta Ads Manager is a required skill, but it does not appear in the r\u00e9sum\u00e9's projects section."
+      },
+      {
+        "keyword": "copywriting skills in English",
+        "category": "soft_skill",
+        "importance": "required",
+        "suggested_section": "summary",
+        "why_it_matters": "The JD states that copywriting skills in English are a required skill, but it does not appear in the r\u00e9sum\u00e9's summary."
+      },
+      {
+        "keyword": "email marketing platforms",
+        "category": "tool",
+        "importance": "required",
+        "suggested_section": "projects",
+        "why_it_matters": "The JD states that email marketing platforms are a required skill, but it does not appear in the r\u00e9sum\u00e9's projects section."
+      },
+      {
+        "keyword": "analytical mindset",
+        "category": "concept",
+        "importance": "required",
+        "suggested_section": "experience",
+        "why_it_matters": "The JD states that an analytical mindset is a required skill, but it does not appear in the r\u00e9sum\u00e9's experience section."
+      }
+    ],
+    "keyword_match_score": 50
+  },
+  "bullets": {
+    "bullet_quality_avg": 0.0,
+    "bullets": [
+      {
+        "text": "Made a game with a game loop and sprite rendering.",
+        "source": "projects",
+        "a_score": 1.0,
+        "t_score": 1.0,
+        "i_score": 0.5,
+        "bullet_score": "0.8333"
+      },
+      {
+        "text": "Built a level editor.",
+        "source": "projects",
+        "a_score": 1.0,
+        "t_score": 1.0,
+        "i_score": 0.5,
+        "bullet_score": "0.8333"
+      },
+      {
+        "text": "Added mob spawner and enemy AI.",
+        "source": "projects",
+        "a_score": 1.0,
+        "t_score": 1.0,
+        "i_score": 0.5,
+        "bullet_score": "0.8333"
+      },
+      {
+        "text": "Implemented HP bar and HUD using C++.",
+        "source": "projects",
+        "a_score": 1.0,
+        "t_score": 1.0,
+        "i_score": 0.5,
+        "bullet_score": "0.8333"
+      },
+      {
+        "text": "Shipped a game in 48 hours.",
+        "source": "projects",
+        "a_score": 1.0,
+        "t_score": 1.0,
+        "i_score": 0.5,
+        "bullet_score": "0.8333"
+      },
+      {
+        "text": "Did collision detection.",
+        "source": "projects",
+        "a_score": 1.0,
+        "t_score": 1.0,
+        "i_score": 0.5,
+        "bullet_score": "0.8333"
+      },
+      {
+        "text": "Made asset pipeline.",
+        "source": "projects",
+        "a_score": 1.0,
+        "t_score": 1.0,
+        "i_score": 0.5,
+        "bullet_score": "0.8333"
+      },
+      {
+        "text": "Worked on multiplayer netcode.",
+        "source": "projects",
+        "a_score": 1.0,
+        "t_score": 1.0,
+        "i_score": 0.5,
+        "bullet_score": "0.8333"
+      },
+      {
+        "text": "Built game loop and tiled map loading.",
+        "source": "projects",
+        "a_score": 1.0,
+        "t_score": 1.0,
+        "i_score": 0.5,
+        "bullet_score": "0.8333"
+      },
+      {
+        "text": "Improved performance.",
+        "source": "experience",
+        "a_score": 0.5,
+        "t_score": 0.5,
+        "i_score": 0.0,
+        "bullet_score": "0.5000"
+      }
+    ]
+  },
+  "jargon": {
+    "jargon_score": 0,
+    "flags": [
+      {
+        "term": "game loop",
+        "found_in": "projects",
+        "translation": "Real-time application loop / event-driven architecture",
+        "why_it_matters": "As a RTIS graduate, Jamie's experience with game loops may be unfamiliar to non-game-dev recruiters."
+      },
+      {
+        "term": "sprite rendering",
+        "found_in": "projects",
+        "translation": "2D graphics rendering",
+        "why_it_matters": "Jamie's proficiency in sprite rendering may be seen as a strength in the context of game development, but not directly applicable to other fields."
+      },
+      {
+        "term": "level editor",
+        "found_in": "projects",
+        "translation": "Developer tooling / content authoring tool",
+        "why_it_matters": "Jamie's experience with level editors may be viewed as a valuable skill in game development, but not directly applicable to other fields."
+      },
+      {
+        "term": "mob spawner / enemy AI",
+        "found_in": "projects",
+        "translation": "Entity management system / behaviour system",
+        "why_it_matters": "Jamie's experience with mob spawners and enemy AI may be seen as a strength in the context of game development, but not directly applicable to other fields."
+      },
+      {
+        "term": "HP bar / HUD",
+        "found_in": "projects",
+        "translation": "Real-time UI rendering / overlay system",
+        "why_it_matters": "Jamie's experience with HP bars and HUDs may be viewed as a valuable skill in game development, but not directly applicable to other fields."
+      },
+      {
+        "term": "collision detection (SAT, AABB)",
+        "found_in": "projects",
+        "translation": "Computational geometry / spatial algorithms",
+        "why_it_matters": "Jamie's experience with collision detection may be seen as a strength in the context of game development, but not directly applicable to other fields."
+      },
+      {
+        "term": "gameplay programmer",
+        "found_in": "projects",
+        "translation": "Application developer / systems programmer",
+        "why_it_matters": "Jamie's experience as a gameplay programmer may be viewed as a valuable skill in game development, but not directly applicable to other fields."
+      },
+      {
+        "term": "shipped a game",
+        "found_in": "projects",
+        "translation": "Delivered a software product to end users",
+        "why_it_matters": "Jamie's experience shipping games may be seen as a strength in the context of game development, but not directly applicable to other fields."
+      },
+      {
+        "term": "game jam (48 hours)",
+        "found_in": "projects",
+        "translation": "Rapid prototyping under time constraints",
+        "why_it_matters": "Jamie's experience with game jams may be viewed as a valuable skill in game development, but not directly applicable to other fields."
+      },
+      {
+        "term": "tiled map loading",
+        "found_in": "projects",
+        "translation": "Data-driven level/content loading from structured files",
+        "why_it_matters": "Jamie's experience with tiled map loading may be seen as a strength in the context of game development, but not directly applicable to other fields."
+      },
+      {
+        "term": "component-based engine",
+        "found_in": "projects",
+        "translation": "Component architecture / ECS (Entity-Component-System)",
+        "why_it_matters": "Jamie's experience with component-based engines may be viewed as a valuable skill in game development, but not directly applicable to other fields."
+      },
+      {
+        "term": "asset pipeline",
+        "found_in": "projects",
+        "translation": "Content/data pipeline / build automation",
+        "why_it_matters": "Jamie's experience with asset pipelines may be seen as a strength in the context of game development, but not directly applicable to other fields."
+      },
+      {
+        "term": "frame rate optimisation",
+        "found_in": "projects",
+        "translation": "Performance profiling and optimisation",
+        "why_it_matters": "Jamie's experience with frame rate optimisation may be viewed as a valuable skill in game development, but not directly applicable to other fields."
+      },
+      {
+        "term": "multiplayer netcode",
+        "found_in": "projects",
+        "translation": "Real-time network programming / client-server architecture",
+        "why_it_matters": "Jamie's experience with multiplayer netcode may be seen as a strength in the context of game development, but not directly applicable to other fields."
+      }
+    ]
+  },
+  "structure": {
+    "structure_score": 100.0,
+    "thirds": {
+      "top": {
+        "fit_rating": 1.0,
+        "present": [
+          "Name is present",
+          "At least one contact field is present (email, phone, linkedin, github, or portfolio)",
+          "A professional summary is present (resume_profile.summary is non-empty)",
+          "At least one project is present and positioned as the lead/best project (resume_profile.projects is non-empty)"
+        ],
+        "missing": []
+      },
+      "middle": {
+        "fit_rating": 1.0,
+        "present": [
+          "Projects section is present and contains at least one entry with bullets",
+          "Experience section is present and contains at least one entry with bullets",
+          "Bullets across both sections follow ATI structure: each bullet has an Action verb, a Task description, and an Impact statement"
+        ],
+        "missing": []
+      },
+      "bottom": {
+        "fit_rating": 1.0,
+        "present": [
+          "Education section is present with at least one entry",
+          "Skills section is present and populated across at least two categories (languages, frameworks, tools, concepts, platforms)",
+          "Skills are keyword-dense: at least 8 distinct skill tokens are present across all skill categories combined"
+        ],
+        "missing": []
+      }
+    }
+  },
+  "degree_alignment": {
+    "degree_alignment_score": 96.67,
+    "breakdown": {
+      "domain_overlap": {
+        "rating": 2,
+        "rationale": "The degree program's domain of Low latency systems, engine development, high-performance computing is fully matched by the JD's required and preferred skills."
+      },
+      "role_fit": {
+        "rating": 1,
+        "rationale": "The role title and responsibilities partially overlap with the degree domain (e.g. adjacent discipline), but significant portions fall outside it."
+      },
+      "keyword_alignment": {
+        "rating": 2,
+        "rationale": "8 JD keywords are consistent with the degree domain: A/B testing, conversion rate optimisation, SEO fundamentals, customer segmentation, lifecycle marketing, and analytical mindset"
+      }
+    }
+  },
+  "overall_score": 45,
+  "passes_ats_threshold": false,
+  "summary": "- The candidate's resume aligns with the job description in terms of skill and keyword alignment, particularly in areas such as high-performance computing, engine development, and game tools. However, notable skills like Google Ads and Meta Ads Manager are absent from their resume.\n- Their experience and project entries demonstrate relevance to the role's responsibilities, including their work on multiplayer netcode and game loop implementation. The Game Jam Project showcases asset pipeline development, which is also relevant to the job description.\n- The candidate's degree program in Real-Time Interactive Simulation (RTIS) aligns well with the nature of the role, as it emphasizes low latency systems, engine development, and high-performance computing."
+}

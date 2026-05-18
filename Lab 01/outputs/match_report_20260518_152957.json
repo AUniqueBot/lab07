@@ -1,0 +1,458 @@
+{
+  "meta": {
+    "degree": "RTIS",
+    "generated_at": "2026-05-18T15:29:55"
+  },
+  "resume_profile": {
+    "name": "ALEX TAN MING WEI",
+    "contact": {
+      "email": "alex.tan@email.com",
+      "phone": "+65 9123 4567",
+      "linkedin": "linkedin.com/in/alextan",
+      "github": "github.com/alextan",
+      "portfolio": ""
+    },
+    "summary": "Systems-oriented RTIS graduate with hands-on experience building real-time simulation systems, REST APIs, and containerised infrastructure tools.",
+    "education": [
+      {
+        "school": "DigiPen Institute of Technology Singapore",
+        "degree": "Bachelor of Science in Real-Time Interactive Simulation (RTIS)",
+        "graduation_date": "May 2026",
+        "courses": [
+          "Operating Systems",
+          "Computer Networks",
+          "Distributed Systems",
+          "Computer Graphics",
+          "Algorithms & Data Structures"
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "title": "Distributed Task Scheduler",
+        "date": "Aug 2025 ? Dec 2025",
+        "bullets": [
+          "Designed a Python-based distributed task scheduler using Redis and Docker that reduced job processing time by 40%, handling 500+ concurrent tasks.",
+          "Implemented RESTful APIs with FastAPI and deployed on AWS ECS using Terraform, achieving 99.9% uptime over a 3-month period.",
+          "Automated CI/CD pipeline with GitHub Actions, cutting deployment time from 30 minutes to under 5 minutes."
+        ]
+      },
+      {
+        "title": "Real-Time Physics Engine",
+        "date": "Jan 2025 ? May 2025",
+        "bullets": [
+          "Built a real-time application loop in C++ with Vulkan rendering that sustained 60 fps on 500+ dynamic objects simultaneously.",
+          "Implemented spatial algorithms (AABB broad-phase, SAT narrow-phase) in C++",
+          "Deployed cross-platform on Windows and Linux using CMake."
+        ]
+      },
+      {
+        "title": "Linux Monitoring Dashboard",
+        "date": "Mar 2024 ? Jun 2024",
+        "bullets": [
+          "Developed a Prometheus + Grafana monitoring stack with Bash automation scripts that detected system anomalies 3x faster than manual log review.",
+          "Containerised the stack with Docker Compose; integrated Kubernetes Helm charts for scaling across 10-node clusters."
+        ]
+      }
+    ],
+    "experience": [
+      {
+        "title": "Systems Engineering Intern",
+        "company": "Accenture Singapore",
+        "date": "May 2025 ? Aug 2025",
+        "bullets": [
+          "Automated infrastructure provisioning with Terraform and Ansible across AWS GCP environments, reducing manual setup time by 60%.",
+          "Wrote Python scripts to parse and validate Kubernetes pod logs, enabling the team to resolve incidents 50% faster."
+        ]
+      }
+    ],
+    "skills": {
+      "languages": [
+        "Python",
+        "C++",
+        "Go",
+        "Bash"
+      ],
+      "frameworks": [
+        "FastAPI",
+        "Pytest",
+        "gRPC"
+      ],
+      "tools": [
+        "Docker",
+        "Kubernetes",
+        "Terraform",
+        "Ansible",
+        "Prometheus",
+        "Grafana",
+        "GitHub Actions"
+      ],
+      "concepts": [
+        "REST API",
+        "microservices",
+        "CI/CD",
+        "distributed systems",
+        "TCP/IP",
+        "DNS"
+      ],
+      "platforms": [
+        "AWS",
+        "GCP",
+        "Linux"
+      ]
+    }
+  },
+  "jd_profile": {
+    "required_skills": [
+      "Python",
+      "Go",
+      "C++",
+      "Linux",
+      "Bash",
+      "Docker",
+      "Kubernetes",
+      "TCP/IP",
+      "DNS",
+      "load balancing",
+      "AWS",
+      "GCP",
+      "Azure",
+      "Strong problem-solving skills",
+      "Good written and verbal communication in English"
+    ],
+    "preferred_skills": [
+      "CI/CD pipelines",
+      "Infrastructure as Code",
+      "Distributed systems",
+      "Consensus algorithms",
+      "Observability tools",
+      "Financial systems",
+      "Trading platforms"
+    ]
+  },
+  "keyword_match": {
+    "present": [
+      {
+        "keyword": "Python",
+        "category": "language",
+        "found_in": "skills",
+        "exact_match": true
+      },
+      {
+        "keyword": "C++",
+        "category": "language",
+        "found_in": "skills",
+        "exact_match": true
+      },
+      {
+        "keyword": "Linux",
+        "category": "platforms",
+        "found_in": "skills",
+        "exact_match": true
+      },
+      {
+        "keyword": "Docker",
+        "category": "tools",
+        "found_in": "skills",
+        "exact_match": true
+      },
+      {
+        "keyword": "Kubernetes",
+        "category": "tools",
+        "found_in": "skills",
+        "exact_match": true
+      },
+      {
+        "keyword": "TCP/IP",
+        "category": "concepts",
+        "found_in": "skills",
+        "exact_match": true
+      }
+    ],
+    "missing": [
+      {
+        "keyword": "Go",
+        "category": "language",
+        "importance": "required",
+        "suggested_section": "skills",
+        "why_it_matters": "Strong problem-solving skills"
+      },
+      {
+        "keyword": "Bash",
+        "category": "languages",
+        "importance": "preferred",
+        "suggested_section": "skills",
+        "why_it_matters": "Good written and verbal communication in English"
+      },
+      {
+        "keyword": "DNS",
+        "category": "concepts",
+        "importance": "required",
+        "suggested_section": "skills",
+        "why_it_matters": "load balancing"
+      },
+      {
+        "keyword": "AWS",
+        "category": "platforms",
+        "importance": "preferred",
+        "suggested_section": "skills",
+        "why_it_matters": ""
+      },
+      {
+        "keyword": "GCP",
+        "category": "platforms",
+        "importance": "required",
+        "suggested_section": "skills",
+        "why_it_matters": ""
+      },
+      {
+        "keyword": "Azure",
+        "category": "platforms",
+        "importance": "preferred",
+        "suggested_section": "skills",
+        "why_it_matters": ""
+      },
+      {
+        "keyword": "Strong problem-solving skills",
+        "category": "soft_skill",
+        "importance": "required",
+        "suggested_section": "summary",
+        "why_it_matters": "Strong problem-solving skills"
+      },
+      {
+        "keyword": "Good written and verbal communication in English",
+        "category": "soft_skill",
+        "importance": "preferred",
+        "suggested_section": "summary",
+        "why_it_matters": "Good written and verbal communication in English"
+      },
+      {
+        "keyword": "CI/CD pipelines",
+        "category": "concepts",
+        "importance": "required",
+        "suggested_section": "skills",
+        "why_it_matters": ""
+      },
+      {
+        "keyword": "Infrastructure as Code",
+        "category": "concepts",
+        "importance": "preferred",
+        "suggested_section": "skills",
+        "why_it_matters": ""
+      },
+      {
+        "keyword": "Distributed systems",
+        "category": "concepts",
+        "importance": "required",
+        "suggested_section": "skills",
+        "why_it_matters": ""
+      },
+      {
+        "keyword": "Consensus algorithms",
+        "category": "concepts",
+        "importance": "preferred",
+        "suggested_section": "skills",
+        "why_it_matters": ""
+      },
+      {
+        "keyword": "Observability tools",
+        "category": "concepts",
+        "importance": "required",
+        "suggested_section": "skills",
+        "why_it_matters": ""
+      },
+      {
+        "keyword": "Financial systems",
+        "category": "concepts",
+        "importance": "preferred",
+        "suggested_section": "skills",
+        "why_it_matters": ""
+      },
+      {
+        "keyword": "Trading platforms",
+        "category": "concepts",
+        "importance": "required",
+        "suggested_section": "skills",
+        "why_it_matters": ""
+      }
+    ],
+    "keyword_match_score": 0
+  },
+  "bullets": {
+    "bullet_quality_avg": 96.67,
+    "bullets": [
+      {
+        "text": "Designed a Python-based distributed task scheduler using Redis and Docker that reduced job processing time by 40%, handling 500+ concurrent tasks.",
+        "source": "projects",
+        "a_score": 1.0,
+        "t_score": 1.0,
+        "i_score": 1.0,
+        "bullet_score": 3.0
+      },
+      {
+        "text": "Implemented RESTful APIs with FastAPI and deployed on AWS ECS using Terraform, achieving 99.9% uptime over a 3-month period.",
+        "source": "projects",
+        "a_score": 1.0,
+        "t_score": 1.0,
+        "i_score": 1.0,
+        "bullet_score": 3.0
+      },
+      {
+        "text": "Automated CI/CD pipeline with GitHub Actions, cutting deployment time from 30 minutes to under 5 minutes.",
+        "source": "projects",
+        "a_score": 1.0,
+        "t_score": 1.0,
+        "i_score": 1.0,
+        "bullet_score": 3.0
+      },
+      {
+        "text": "Built a real-time application loop in C++ with Vulkan rendering that sustained 60 fps on 500+ dynamic objects simultaneously.",
+        "source": "projects",
+        "a_score": 1.0,
+        "t_score": 1.0,
+        "i_score": 1.0,
+        "bullet_score": 3.0
+      },
+      {
+        "text": "Implemented spatial algorithms (AABB broad-phase, SAT narrow-phase) in C++",
+        "source": "projects",
+        "a_score": 1.0,
+        "t_score": 1.0,
+        "i_score": 0.5,
+        "bullet_score": 2.5
+      },
+      {
+        "text": "Deployed cross-platform on Windows and Linux using CMake.",
+        "source": "projects",
+        "a_score": 1.0,
+        "t_score": 1.0,
+        "i_score": 0.5,
+        "bullet_score": 2.5
+      },
+      {
+        "text": "Developed a Prometheus + Grafana monitoring stack with Bash automation scripts that detected system anomalies 3x faster than manual log review.",
+        "source": "projects",
+        "a_score": 1.0,
+        "t_score": 1.0,
+        "i_score": 1.0,
+        "bullet_score": 3.0
+      },
+      {
+        "text": "Containerised the stack with Docker Compose; integrated Kubernetes Helm charts for scaling across 10-node clusters.",
+        "source": "projects",
+        "a_score": 1.0,
+        "t_score": 1.0,
+        "i_score": 1.0,
+        "bullet_score": 3.0
+      },
+      {
+        "text": "Automated infrastructure provisioning with Terraform and Ansible across AWS GCP environments, reducing manual setup time by 60%.",
+        "source": "experience",
+        "a_score": 1.0,
+        "t_score": 1.0,
+        "i_score": 0.5,
+        "bullet_score": 2.5
+      },
+      {
+        "text": "Wrote Python scripts to parse and validate Kubernetes pod logs, enabling the team to resolve incidents 50% faster.",
+        "source": "experience",
+        "a_score": 1.0,
+        "t_score": 1.0,
+        "i_score": 1.0,
+        "bullet_score": 3.0
+      }
+    ]
+  },
+  "jargon": {
+    "jargon_score": 0,
+    "flags": [
+      {
+        "term": "Game loop",
+        "found_in": "experience",
+        "translation": "Real-time application loop / event-driven architecture",
+        "why_it_matters": "As an RTIS graduate, the candidate's experience with real-time systems may be relevant to game development."
+      },
+      {
+        "term": "Sprite rendering",
+        "found_in": "projects",
+        "translation": "2D graphics rendering",
+        "why_it_matters": "The candidate's experience with 2D graphics rendering may be valuable in a game development context."
+      },
+      {
+        "term": "Level editor",
+        "found_in": "projects",
+        "translation": "Developer tooling / content authoring tool",
+        "why_it_matters": "As an IMGD graduate, the candidate's experience with level editors may be relevant to game development."
+      },
+      {
+        "term": "Gameplay programmer",
+        "found_in": "experience",
+        "translation": "Application developer / systems programmer",
+        "why_it_matters": "The candidate's experience as a systems engineer may translate well to gameplay programming roles."
+      },
+      {
+        "term": "Shipped a game",
+        "found_in": "projects",
+        "translation": "Delivered a software product to end users",
+        "why_it_matters": "As an IMGD graduate, the candidate's experience with delivering games may be valuable in a game development context."
+      },
+      {
+        "term": "Tiled map loading",
+        "found_in": "projects",
+        "translation": "Data-driven level/content loading from structured files",
+        "why_it_matters": "The candidate's experience with tiled map loading may be relevant to game development, particularly in the context of IMGD."
+      },
+      {
+        "term": "Component-based engine",
+        "found_in": "projects",
+        "translation": "Component architecture / ECS (Entity-Component-System)",
+        "why_it_matters": "As an RTIS graduate, the candidate's experience with component-based engines may be valuable in a game development context."
+      },
+      {
+        "term": "Asset pipeline",
+        "found_in": "projects",
+        "translation": "Content/data pipeline / build automation",
+        "why_it_matters": "The candidate's experience with asset pipelines may be relevant to game development, particularly in the context of IMGD."
+      }
+    ]
+  },
+  "structure": {
+    "structure_score": 100.0,
+    "thirds": {
+      "top": {
+        "fit_rating": 1.0,
+        "present": [
+          "Name is present",
+          "At least one contact field is present (email, phone, linkedin, github, or portfolio)",
+          "A professional summary is present (resume_profile.summary is non-empty)",
+          "At least one project is present and positioned as the lead/best project (resume_profile.projects is non-empty)"
+        ],
+        "missing": []
+      },
+      "middle": {
+        "fit_rating": 1.0,
+        "present": [
+          "Projects section is present and contains at least one entry with bullets",
+          "Experience section is present and contains at least one entry with bullets",
+          "Bullets across both sections follow ATI structure: each bullet has an Action verb, a Task description, and an Impact statement"
+        ],
+        "missing": []
+      },
+      "bottom": {
+        "fit_rating": 1.0,
+        "present": [
+          "Education section is present with at least one entry",
+          "Skills section is present and populated across at least two categories (languages, frameworks, tools, concepts, platforms)",
+          "Skills are keyword-dense: at least 8 distinct skill tokens are present across all skill categories combined"
+        ],
+        "missing": []
+      }
+    }
+  },
+  "degree_alignment": {
+    "degree_alignment_score": 80
+  },
+  "overall_score": 47,
+  "passes_ats_threshold": false,
+  "summary": "- The candidate's resume shows alignment with the job description in terms of skill and keyword presence, particularly with languages such as Python and C++, as well as frameworks like FastAPI. However, notable skills like Go and Bash are absent from their profile.\n- Their experience and project entries demonstrate relevance to the role's responsibilities, including automation of infrastructure provisioning with Terraform and Ansible, and deployment of cross-platform applications using Docker Compose.\n- The candidate's degree program in RTIS aligns well with the nature of the role, given its focus on low latency systems, engine development, and high-performance computing."
+}
